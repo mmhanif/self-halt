@@ -81,8 +81,10 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="Critical Chain: Project Management and the Theory of Constraints – self halt">
 <meta property="og:description" content="Critical Chain: Project Management and the Theory of Constraints by Eliyahu M. Goldratt">
-<meta property="og:image" content="Critical_Chain.jpg">
+<meta property="og:image" content="https://blog.hanif.io/books/2023-01-29-critical-chain/Critical_Chain.jpg">
 <meta property="og:site_name" content="self halt">
+<meta property="og:image:height" content="191">
+<meta property="og:image:width" content="128">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -261,7 +263,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/blog\.hanif\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

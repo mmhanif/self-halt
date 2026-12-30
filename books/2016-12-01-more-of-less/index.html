@@ -81,8 +81,10 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="The More of Less – self halt">
 <meta property="og:description" content="The More of Less: Finding the Life You Want Under Everything You Own by Joshua Becker">
-<meta property="og:image" content="the_more_of_less.jpg">
+<meta property="og:image" content="https://blog.hanif.io/books/2016-12-01-more-of-less/the_more_of_less.jpg">
 <meta property="og:site_name" content="self halt">
+<meta property="og:image:height" content="500">
+<meta property="og:image:width" content="500">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -257,7 +259,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/blog\.hanif\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

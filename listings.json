@@ -1,30 +1,8 @@
 [
   {
-    "listing": "/what-i-read-in.html",
-    "items": [
-      "/posts/2025-12-31-what-i-read-in-2025/index.html",
-      "/posts/2024-12-31-what-i-read-in-2024/index.html",
-      "/posts/2023-12-31-what-i-read-in-2023/index.html",
-      "/posts/2022-12-31-what-i-read-in-2022/index.html",
-      "/posts/2022-01-09-what-i-read-in-2021/index.html",
-      "/posts/2021-01-17-what-i-read-in-2020/index.html",
-      "/posts/2020-06-30-what-i-read-in-2020-so-far/index.html",
-      "/posts/2019-12-31-what-i-read-in-2019/index.html",
-      "/posts/2018-12-31-what-i-read-in-2018/index.html",
-      "/posts/2017-12-31-what-i-read-in-2017/index.html",
-      "/posts/2017-01-17-what-i-read-in-2016/index.html"
-    ]
-  },
-  {
-    "listing": "/ddia.html",
-    "items": [
-      "/projects/ddia/ddia-chapter-4/index.html",
-      "/projects/ddia/ddia-chapter-4-presentation/index.html"
-    ]
-  },
-  {
     "listing": "/books.html",
     "items": [
+      "/books/2026-12-17-the-infinity-machine/index.html",
       "/books/2026-09-30-the-prize/index.html",
       "/books/2025-12-24-the-millionaire-fastlane/index.html",
       "/books/2025-12-12-the-story-of-russia/index.html",
@@ -443,6 +421,29 @@
       "/books/2016-12-01-few-lessons-from-sherlock-holmes/index.html",
       "/books/2016-12-01-song-of-the-dodo/index.html",
       "/books/2016-12-01-startup-stories/index.html"
+    ]
+  },
+  {
+    "listing": "/ddia.html",
+    "items": [
+      "/projects/ddia/ddia-chapter-4/index.html",
+      "/projects/ddia/ddia-chapter-4-presentation/index.html"
+    ]
+  },
+  {
+    "listing": "/what-i-read-in.html",
+    "items": [
+      "/posts/2025-12-31-what-i-read-in-2025/index.html",
+      "/posts/2024-12-31-what-i-read-in-2024/index.html",
+      "/posts/2023-12-31-what-i-read-in-2023/index.html",
+      "/posts/2022-12-31-what-i-read-in-2022/index.html",
+      "/posts/2022-01-09-what-i-read-in-2021/index.html",
+      "/posts/2021-01-17-what-i-read-in-2020/index.html",
+      "/posts/2020-06-30-what-i-read-in-2020-so-far/index.html",
+      "/posts/2019-12-31-what-i-read-in-2019/index.html",
+      "/posts/2018-12-31-what-i-read-in-2018/index.html",
+      "/posts/2017-12-31-what-i-read-in-2017/index.html",
+      "/posts/2017-01-17-what-i-read-in-2016/index.html"
     ]
   },
   {
