@@ -2,16 +2,20 @@
 title: "I See You've Called in Dead"
 description: "**I See You've Called in Dead** by John Kenney"
 date: 2026-02-22
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: I_See_Youve_Called_in_Dead.jpg
-draft: true
+draft: false
 ---
 
 ![**I See You've Called in Dead** by John Kenney](I_See_Youve_Called_in_Dead.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9798989923014</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+Quirky novel exploring death and what it means to be alive. It strikes a good balance between humorous and emotional. Not life-changing, but enjoyable nonetheless.
 
 # AI Generated Content
 

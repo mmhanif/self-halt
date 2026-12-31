@@ -4,13 +4,17 @@ description: "**A Historian in Gaza** by Jean-Pierre Filiu"
 date: 2026-04-27
 categories: [books, "2026", Audible, non-fiction]
 image: A_Historian_in_Gaza.jpg
-draft: true
+draft: false
 ---
 ![**A Historian in Gaza** by Jean-Pierre Filiu](A_Historian_in_Gaza.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 1805265407</sup>
 
 *Audible*
+
+# My Thoughts
+
+An important, first-person witness account of the suffering in Gaza following the displacement of millions of people as a result of the deplorable actions of the Israeli government and army. Despite a so-called ceasefire and now a change in leadership in Israel, there is still no end in sight to the suffering of the Palestinians in Gaza.
 
 # AI Generated Content
 

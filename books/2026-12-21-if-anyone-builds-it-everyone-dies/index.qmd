@@ -1,17 +1,25 @@
 ---
 title: "If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All"
-description: "**If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All** by Eliezer Yudkowsky"
+description: "**If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All** by Eliezer Yudkowsky and Nate Soares"
 date: 2026-12-21
 categories: [books, "2026", Hardcover, non-fiction]
 image: If_Anyone_Builds_It_Everyone_Dies.jpg
-draft: true
+draft: false
 ---
 
-![**If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All** by Eliezer Yudkowsky](If_Anyone_Builds_It_Everyone_Dies.jpg){fig-align="left" width=60%}
+![**If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All** by Eliezer Yudkowsky and Nate Soares](If_Anyone_Builds_It_Everyone_Dies.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780316595643</sup>
 
 *Hardcover*
+
+# My Thoughts
+
+I started this book skeptical of its premise. I finished it with a better understanding of the authors' arguments and the mechanisms by which they believe a superintelligence might turn against mankind. I would say my p(doom) went from about 1% to 20%.
+
+I still think the authors make some leaps of logic that I am not convinced by, in particular the idea that a superintelligence would inevitably view human life as expendable.
+
+Overall, I do recommend reading this book to better educate yourself on the risks we are running in the headlong race to AGI.
 
 # AI Generated Content
 

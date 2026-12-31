@@ -2,16 +2,20 @@
 title: "Apple in China"
 description: "**Apple in China** by Patrick McGee"
 date: 2026-08-12
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Apple_in_China.jpg
-draft: true
+draft: false
 ---
 
 ![**Apple in China** by Patrick McGee](Apple_in_China.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781668053379</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+I really enjoyed this in-depth dive into Apple's involvement in China, both as a manufacturer and from a sales point of view. The book leaves you with a deeper and richer understanding of Apple, China and the tech industry. Highly recommended.
 
 # AI Generated Content
 

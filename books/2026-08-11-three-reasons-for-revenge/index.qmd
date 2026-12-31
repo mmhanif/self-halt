@@ -2,16 +2,20 @@
 title: "Three Reasons for Revenge"
 description: "**Three Reasons for Revenge** by Dervla McTiernan"
 date: 2026-08-11
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: Three_Reasons_for_Revenge.jpg
-draft: true
+draft: false
 ---
 
 ![**Three Reasons for Revenge** by Dervla McTiernan](Three_Reasons_for_Revenge.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780063042292</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+Dervla McTiernan has matured into an accomplished murder/mystery writer. Although I enjoy her novels that are set in Ireland more than the Australian or US works, this was still an enjoyable read with a number of twists and turns.
 
 # AI Generated Content
 

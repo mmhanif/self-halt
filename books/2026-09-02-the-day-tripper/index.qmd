@@ -2,16 +2,22 @@
 title: "The Day Tripper"
 description: "**The Day Tripper** by James Goodhand"
 date: 2026-09-02
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: The_Day_Tripper.jpg
-draft: true
+draft: false
 ---
 
 ![**The Day Tripper** by James Goodhand](The_Day_Tripper.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780778369646</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+I really enjoyed this "sort of time travel" tale of a person who suddenly starts experiencing his life out of order - one day he's 20, the next he's middle-aged.
+
+The initial part of the main character's journey is a little dark and depressing - he's an alcoholic who seems to continually mess up his relationships with people who care for him - but it progresses to an uplifting and quite emotional ending. Highly recommended!
 
 # AI Generated Content
 

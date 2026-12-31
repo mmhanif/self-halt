@@ -2,16 +2,22 @@
 title: "In Lieu of You: A British Time Travel Adventure"
 description: "**In Lieu of You: A British Time Travel Adventure** by Keith A. Pearson"
 date: 2026-08-22
-categories: [books, "2026", Kindle, fiction]
+categories: [books, "2026", Audible, fiction]
 image: In_Lieu_of_You.jpg
-draft: true
+draft: false
 ---
 
 ![**In Lieu of You: A British Time Travel Adventure** by Keith A. Pearson](In_Lieu_of_You.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9798856524566</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+As a big fan of the time-travel genre, I couldn't resist trying out some of the works of Keith Pearson, who seems to specialize in it. In fact, even more niche, he seems to specialize in time travel books set in small UK towns, with travel back to the 1980s involved in some way or another. In this book, the travel is back to the 1990s rather than the 1980s.
+
+To use a restaurant analogy, this isn't haute cuisine but rather comfort food delivered well. His books often feel like you can predict what will happen, but then he throws in an unexpected twist that catches you off guard.
 
 # AI Generated Content
 

@@ -4,7 +4,7 @@ description: "**The Book of Doors** by Gareth Brown"
 date: 2026-10-20
 categories: [books, "2026", Kindle, fiction]
 image: The_Book_of_Doors.jpg
-draft: true
+draft: false
 ---
 
 ![**The Book of Doors** by Gareth Brown](The_Book_of_Doors.jpg){fig-align="left" width=60%}
@@ -12,6 +12,10 @@ draft: true
 <sup>isbn-13: 9780063323988</sup>
 
 *Kindle*
+
+# My Thoughts
+
+This was an enjoyable fantasy-esque novel with thought-provoking plot twists.
 
 # AI Generated Content
 

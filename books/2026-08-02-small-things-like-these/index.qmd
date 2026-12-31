@@ -4,7 +4,7 @@ description: "**Small Things Like These** by Claire Keegan"
 date: 2026-08-02
 categories: [books, "2026", Hardcover, fiction]
 image: Small_Things_Like_These.jpg
-draft: true
+draft: false
 ---
 
 ![**Small Things Like These** by Claire Keegan](Small_Things_Like_These.jpg){fig-align="left" width=60%}
@@ -12,6 +12,10 @@ draft: true
 <sup>isbn-13: 9780802158741</sup>
 
 *Hardcover*
+
+# My Thoughts
+
+A beautifully written and moving short novella. This was my first Claire Keegan book, but hopefully not the last.
 
 # AI Generated Content
 

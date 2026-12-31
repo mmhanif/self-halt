@@ -2,16 +2,20 @@
 title: "God's Junk Drawer"
 description: "**God's Junk Drawer** by Peter Clines"
 date: 2026-05-23
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: Gods_Junk_Drawer_2.jpg
-draft: true
+draft: false
 ---
 
 ![**God's Junk Drawer** by Peter Clines](Gods_Junk_Drawer_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9798874830878</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+I loved a lot of Clines' earlier work, such as the [*Ex-Heroes* series](../2016-12-01-ex-heroes-series/index.qmd) and the creepy *14*. His more recent works have not really reached those heights. This was a fun "sci-fi masquerading as time travel" novel, but nothing more.
 
 # AI Generated Content
 

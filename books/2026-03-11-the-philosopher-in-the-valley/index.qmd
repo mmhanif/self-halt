@@ -2,16 +2,22 @@
 title: "The Philosopher in the Valley: Alex Karp, Palantir and the Rise of the Surveillance State"
 description: "**The Philosopher in the Valley: Alex Karp, Palantir and the Rise of the Surveillance State** by Michael Steinberger"
 date: 2026-03-11
-categories: [books, "2026", Kindle, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: The_Philosopher_in_the_Valley.jpg
-draft: true
+draft: false
 ---
 
 ![**The Philosopher in the Valley: Alex Karp, Palantir and the Rise of the Surveillance State** by Michael Steinberger](The_Philosopher_in_the_Valley.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781668012956</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+An interesting account of one of the earlier companies to have an "AI" label slapped on what they do, although we might call it "AI-adjacent" today. Although many associate Peter Thiel more strongly with Palantir, the "Philosopher" of the book's title, Alex Karp, was the true driving force behind the company's success. He stands out as not having the same deep technical background as other tech CEOs.
+
+The author gets a lot of access to Karp, but the book seems quite balanced and raises a lot of ethical questions around the services Palantir provides. For me, the role Palantir has played in aiding the IDF's destruction of Gaza and its inhabitants is the most deplorable of its questionable actions, although the company denies any part in the AI targeting programs used there.
 
 # AI Generated Content
 

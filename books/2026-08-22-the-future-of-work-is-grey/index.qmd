@@ -2,16 +2,20 @@
 title: "The Future of Work Is Grey: The Untapped Value of Age in the Workforce"
 description: "**The Future of Work Is Grey: The Untapped Value of Age in the Workforce** by Dan Pontefract"
 date: 2026-08-22
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: The_Future_of_Work_Is_Grey.jpg
-draft: true
+draft: false
 ---
 
 ![**The Future of Work Is Grey: The Untapped Value of Age in the Workforce** by Dan Pontefract](The_Future_of_Work_Is_Grey.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781774586440</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+Having now definitely entered into the "Grey" stage of my career, I was intrigued to see if this book would help me make the most of this career phase. Unfortunately, this book didn't deliver any "aha" moments and was a bit disappointing.
 
 # AI Generated Content
 

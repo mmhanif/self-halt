@@ -2,16 +2,20 @@
 title: "The Greatest Sentence Ever Written"
 description: "**The Greatest Sentence Ever Written** by Walter Isaacson"
 date: 2026-08-19
-categories: [books, "2026", ebook, non-fiction]
+categories: [books, "2026", Hardcover, non-fiction]
 image: The_Greatest_Sentence_Ever_Written.jpg
-draft: true
+draft: false
 ---
 
 ![**The Greatest Sentence Ever Written** by Walter Isaacson](The_Greatest_Sentence_Ever_Written.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781982181314</sup>
 
-*ebook*
+*Hardcover*
+
+# My Thoughts
+
+An enjoyable little book that expounds on the many different aspects of one of the most famous sentences ever written. I especially appreciated the sentiments in the quotes below, which inspire us to civic duty.
 
 # Quotes
 

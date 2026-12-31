@@ -4,7 +4,7 @@ description: "**Blessings of Prayer** by Hazrat Mirza Ghulam Ahmad"
 date: 2026-02-14
 categories: [books, "2026", Paperback, non-fiction]
 image: Blessings_of_Prayer.jpg
-draft: true
+draft: false
 ---
 
 ![**Blessings of Prayer** by Hazrat Mirza Ghulam Ahmad](Blessings_of_Prayer.jpg){fig-align="left" width=60%}

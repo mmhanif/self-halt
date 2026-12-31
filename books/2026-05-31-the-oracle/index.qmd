@@ -2,16 +2,22 @@
 title: "The Oracle: A Novel"
 description: "**The Oracle: A Novel** by Ari Juels"
 date: 2026-05-31
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: The_Oracle.jpg
-draft: true
+draft: false
 ---
 
 ![**The Oracle: A Novel** by Ari Juels](The_Oracle.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781945863851</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+I struggled through this one. The premise is intriguing, about the use (and possible misuse) of smart contracts based on blockchain technology.
+
+As a work of fiction, I found it quite lacking though. The characterisation was weak and the plot just not that interesting.
 
 # AI Generated Content
 

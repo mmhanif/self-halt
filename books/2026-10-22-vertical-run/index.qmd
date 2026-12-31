@@ -2,16 +2,24 @@
 title: "Vertical Run"
 description: "**Vertical Run** by Joseph R. Garber"
 date: 2026-10-22
-categories: [books, "2026", Paperback, fiction]
+categories: [books, "2026", Audible, fiction]
 image: Vertical_Run_2.jpg
-draft: true
+draft: false
 ---
 
 ![**Vertical Run** by Joseph R. Garber](Vertical_Run_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780553573923</sup>
 
-*Paperback*
+*Audible*
+
+# My Thoughts
+
+I'm not sure how this ended up in my Audible playlist - possibly it was on sale and caught my eye at some point.
+
+It's interesting to read a novel written in the pre-internet, pre-mobile phone age. Many of the plot points hinge on things people rarely do anymore, like leaving a message on a voicemail machine connected to a landline.
+
+The novel was more or less all action from the start, apart from a few flashback scenes here and there. If you liked the original *Die Hard* movie, you will probably enjoy this.
 
 # AI Generated Content
 

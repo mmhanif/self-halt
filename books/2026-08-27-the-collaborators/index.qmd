@@ -2,16 +2,22 @@
 title: "The Collaborators"
 description: "**The Collaborators** by Michael Idov"
 date: 2026-08-27
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: The_Collaborators_3.jpg
-draft: true
+draft: false
 ---
 
 ![**The Collaborators** by Michael Idov](The_Collaborators_3.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781668055571</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+A passable spy novel, the first of a series. It was entertaining on an intellectual level, but I never felt very invested in the characters.
+
+I'm in two minds on whether to invest in the sequels or explore elsewhere.
 
 # AI Generated Content
 

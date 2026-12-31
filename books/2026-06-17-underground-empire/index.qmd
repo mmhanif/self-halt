@@ -1,17 +1,21 @@
 ---
 title: "Underground Empire: How America Weaponized the World Economy"
-description: "**Underground Empire: How America Weaponized the World Economy** by Henry Farrell"
+description: "**Underground Empire: How America Weaponized the World Economy** by Henry Farrell and Abraham Newman"
 date: 2026-06-17
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Underground_Empire_2.jpg
-draft: true
+draft: false
 ---
 
-![**Underground Empire: How America Weaponized the World Economy** by Henry Farrell](Underground_Empire_2.jpg){fig-align="left" width=60%}
+![**Underground Empire: How America Weaponized the World Economy** by Henry Farrell and Abraham Newman](Underground_Empire_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781250840554</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+An interesting companion read to [*Chokepoints*](../2026-07-14-chokepoints/index.qmd), [*Chip War*](../2026-07-29-chip-war/index.qmd) and [*Apple in China*](../2026-08-12-apple-in-china/index.qmd) that discusses how the world's fiber-optic networks, financial systems, and semiconductor supply chains converge on the United States and give it tremendous leverage.
 
 # AI Generated Content
 

@@ -2,16 +2,22 @@
 title: "Between Two Rivers: Ancient Mesopotamia and the Birth of History"
 description: "**Between Two Rivers: Ancient Mesopotamia and the Birth of History** by Moudhy Al-Rashid"
 date: 2026-04-15
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Between_Two_Rivers_2.jpg
-draft: true
+draft: false
 ---
 
 ![**Between Two Rivers: Ancient Mesopotamia and the Birth of History** by Moudhy Al-Rashid](Between_Two_Rivers_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781324036425</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+It's sometimes hard to get your head around the timescales of both the physical world and of human history. As this book makes clear, by the 6th century BCE Mesopotamians already had millennia of their own past. The book speculates that certain items discovered in archaeological digs could have been from a 6th century BCE museum of that civilization's past.
+
+A fascinating read about a civilization and culture we know relatively little about.
 
 # AI Generated Content
 

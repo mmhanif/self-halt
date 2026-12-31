@@ -2,16 +2,24 @@
 title: "Chokepoints: American Power in the Age of Economic Warfare"
 description: "**Chokepoints: American Power in the Age of Economic Warfare** by Edward Fishman"
 date: 2026-07-14
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Chokepoints.jpg
-draft: true
+draft: false
 ---
 
 ![**Chokepoints: American Power in the Age of Economic Warfare** by Edward Fishman](Chokepoints.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780593712979</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+State Department insider Edward Fishman takes us through four separate economic sanctions campaigns - Iran, China and two campaigns against Russia. The results are a mixed bag.
+
+His warning that losing the economic arena as a place to fight could lead to fighting on the battlefield is interesting in light of the war on Iran instigated this year by the US and Israel. Whereas the US previously had a metaphorical chokepoint on Iran, the war has resulted in Iran taking control of the physical chokepoint of the Strait of Hormuz.
+
+It was a reasonably easy read, though a bit dry at times.
 
 # AI Generated Content
 

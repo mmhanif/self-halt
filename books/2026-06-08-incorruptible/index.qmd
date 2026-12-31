@@ -4,7 +4,7 @@ description: "**Incorruptible: Why Good Companies Go Bad... and How Great Compan
 date: 2026-06-08
 categories: [books, "2026", Hardcover, non-fiction]
 image: Incorruptible.jpg
-draft: true
+draft: false
 ---
 
 ![**Incorruptible: Why Good Companies Go Bad... and How Great Companies Stay Great** by Eric Ries](Incorruptible.jpg){fig-align="left" width=60%}
@@ -12,6 +12,12 @@ draft: true
 <sup>isbn-13: 9798893311860</sup>
 
 *Hardcover*
+
+# My Thoughts
+
+I really enjoyed this book from Eric Ries, author of *The Lean Startup*. He shows how corporate structures and investor incentives make mission drift almost inevitable for public companies. He outlines mechanisms by which company founders can guard against the companies they create being used for outcomes they never intended.
+
+Lots of great stories and examples mean that it is very readable.
 
 # AI Generated Content
 

@@ -4,7 +4,7 @@ description: "**The Age of Extraction: How Tech Platforms Conquered the Economy 
 date: 2026-09-07
 categories: [books, "2026", Hardcover, non-fiction]
 image: The_Age_of_Extraction.jpg
-draft: true
+draft: false
 ---
 
 ![**The Age of Extraction: How Tech Platforms Conquered the Economy and Threaten Our Future Prosperity** by Tim Wu](The_Age_of_Extraction.jpg){fig-align="left" width=60%}
@@ -12,6 +12,12 @@ draft: true
 <sup>isbn-13: 9780593321249</sup>
 
 *Hardcover*
+
+# My Thoughts
+
+In this book the author discusses how technology platforms went from idealistic, mission-driven startups to profit-seeking corporations intent on maximizing their revenues. This book pairs well with [*Incorruptible*](../2026-06-08-incorruptible/index.qmd), which discusses similar themes.
+
+Overall, an interesting, if not thrilling, read.
 
 # AI Generated Content
 

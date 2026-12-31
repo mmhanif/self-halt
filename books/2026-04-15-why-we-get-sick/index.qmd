@@ -2,16 +2,20 @@
 title: "Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease―and How to Fight It"
 description: "**Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease―and How to Fight It** by Benjamin Bikman"
 date: 2026-04-15
-categories: [books, "2026", Kindle, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Why_We_Get_Sick.jpg
-draft: true
+draft: false
 ---
 
 ![**Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease―and How to Fight It** by Benjamin Bikman](Why_We_Get_Sick.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781953295774</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+The book aims to raise awareness of the evils of insulin resistance. It does that, but in a very long-winded way. It was a struggle to get through on Audible, but might be OK in physical or ebook form, where you can more easily skip over the tedious bits.
 
 # AI Generated Content
 

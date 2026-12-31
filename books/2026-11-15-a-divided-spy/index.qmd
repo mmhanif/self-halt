@@ -4,7 +4,7 @@ description: "**A Divided Spy** by Charles Cumming"
 date: 2026-11-15
 categories: [books, "2026", Hardcover, fiction]
 image: A_Divided_Spy_2.jpg
-draft: true
+draft: false
 ---
 
 ![**A Divided Spy** by Charles Cumming](A_Divided_Spy_2.jpg){fig-align="left" width=60%}
@@ -12,6 +12,12 @@ draft: true
 <sup>isbn-13: 9780007467518</sup>
 
 *Hardcover*
+
+# My Thoughts
+
+I didn't realize when I started this book that it was the third book in a series. Although it would have filled in some gaps to have read the earlier books, this one was still quite readable.
+
+I enjoyed that it went into some detail about spycraft, but I'm not sure if it motivated me sufficiently to go back and read the first two.
 
 # AI Generated Content
 

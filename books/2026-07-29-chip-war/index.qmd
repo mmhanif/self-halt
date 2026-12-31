@@ -2,16 +2,20 @@
 title: "Chip War: The Fight for the World's Most Critical Technology"
 description: "**Chip War: The Fight for the World's Most Critical Technology** by Chris Miller"
 date: 2026-07-29
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Chip_War_2.jpg
-draft: true
+draft: false
 ---
 
 ![**Chip War: The Fight for the World's Most Critical Technology** by Chris Miller](Chip_War_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781982172008</sup>
 
-*Hardcover*
+*Audible*
+
+# My Thoughts
+
+An enlightening overview of the chip industry from its early days through to about 2025. The book ends a little early to cover the later AI-related boom in GPUs, and I would have liked more material on Nvidia, but it's still a fascinating read about a hugely important industry.
 
 # AI Generated Content
 

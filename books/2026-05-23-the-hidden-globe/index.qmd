@@ -2,16 +2,20 @@
 title: "The Hidden Globe: How Wealth Hacks the World"
 description: "**The Hidden Globe: How Wealth Hacks the World** by Atossa Araxia Abrahamian"
 date: 2026-05-23
-categories: [books, "2026", Kindle, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: The_Hidden_Globe.jpg
-draft: true
+draft: false
 ---
 
 ![**The Hidden Globe: How Wealth Hacks the World** by Atossa Araxia Abrahamian](The_Hidden_Globe.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780593329856</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+This was a fascinating tour through quirky outposts of the world economy. If you have seen the movie *Tenet*, much of the plot centers around happenings in a "freeport" (as explained by the book's author [in her blog](https://terranullius.substack.com/p/i-figured-out-tenet)). Abrahamian takes us on a tour of a similar "freeport" in Geneva and then moves us around the globe, exploring other places exploiting glitches in economic regulations.
 
 # AI Generated Content
 

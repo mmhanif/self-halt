@@ -2,16 +2,24 @@
 title: "Beyond Broadhall"
 description: "**Beyond Broadhall** by Keith A. Pearson"
 date: 2026-03-17
-categories: [books, "2026", Kindle, fiction]
+categories: [books, "2026", Audible, fiction]
 image: Beyond_Broadhall.jpg
-draft: true
+draft: false
 ---
 
 ![**Beyond Broadhall** by Keith A. Pearson](Beyond_Broadhall.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781543146080</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+As a big fan of the time-travel genre, I couldn't resist trying out some of the works of Keith Pearson, who seems to specialize in it. In fact, even more niche, he seems to specialize in time travel books set in small UK towns, with travel back to the 1980s involved in some way or another.
+
+To use a restaurant analogy, this isn't haute cuisine but rather comfort food delivered well. His books often feel like you can predict what will happen, but then he throws in an unexpected twist that catches you off guard.
+
+If you like time travel and are happy to read something that stays within the typical boundaries of the genre, then [*The '86 Fix*](../2026-03-14-the-86-fix/index.qmd) and its sequel, *Beyond Broadhall*, will keep you pleased.
 
 # AI Generated Content
 

@@ -2,16 +2,20 @@
 title: "AI for Good: How Real People Are Using Artificial Intelligence to Fix Things That Matter"
 description: "**AI for Good: How Real People Are Using Artificial Intelligence to Fix Things That Matter** by Josh Tyrangiel"
 date: 2026-06-02
-categories: [books, "2026", Kindle, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: AI_for_Good.jpg
-draft: true
+draft: false
 ---
 
 ![**AI for Good: How Real People Are Using Artificial Intelligence to Fix Things That Matter** by Josh Tyrangiel](AI_for_Good.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781668082508</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+An ok book. I was hoping for some depth to its analysis, but it seemed a little superficial to me.
 
 # AI Generated Content
 

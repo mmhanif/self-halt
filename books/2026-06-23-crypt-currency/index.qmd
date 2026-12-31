@@ -2,16 +2,20 @@
 title: "Crypt Currency: a Lesson in Orconomics"
 description: "**Crypt Currency: a Lesson in Orconomics** by J. Zachary Pike"
 date: 2026-06-23
-categories: [books, "2026", Kindle, fiction]
+categories: [books, "2026", Audible, fiction]
 image: Crypt_Currency.jpg
-draft: true
+draft: false
 ---
 
 ![**Crypt Currency: a Lesson in Orconomics** by J. Zachary Pike](Crypt_Currency.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781963158052</sup>
 
-*Kindle*
+*Audible*
+
+# My Thoughts
+
+Another J. Zachary Pike novel set in Arth. It comes with his usual satirical wit - this time pointed at the world of cryptocurrencies. If, like me, you enjoyed his earlier novels ([*Orconomics*](../2020-10-12-orconomics/index.qmd), [*Son of a Liche*](../2020-11-23-son-of-a-liche/index.qmd) and [*Dragonfired*](../2024-01-13-dragonfired/index.qmd)), you'll most likely enjoy this one as well.
 
 # AI Generated Content
 
