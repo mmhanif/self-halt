@@ -1,16 +1,22 @@
 ---
 title: "A Man In Full"
-description: "**A Man In Full** by Tm Wolfe"
+description: "**A Man In Full** by Tom Wolfe"
 date: 2026-01-21
 categories: [books, "2026", Paperback, fiction]
 image: A_Man_In_Full.jpg
 draft: true
 ---
-![**A Man In Full** by Tm Wolfe](A_Man_In_Full.jpg){fig-align="left" width=60%}
+![**A Man In Full** by Tom Wolfe](A_Man_In_Full.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781429960694</sup>
 
 *Paperback*
+
+# My Thoughts
+
+I loved Wolfe's *The Bonfire of the Vanities* when I read it many (many) years ago. *A Man in Full* has the same multiple parallel story threads that start to intertwine as the story progresses. I enjoyed the somewhat unexpected introduction of Stoic philosophy to the storyline.
+
+This is definitely a case where the book is much better than the TV series (at least in my opinion).
 
 # AI Generated Content
 
