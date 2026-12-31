@@ -4,7 +4,7 @@ description: "**Agrippa: A Novel of Ancient Rome's Descent into Dictatorship** b
 date: 2026-10-03
 categories: [books, "2026", Audible, fiction]
 image: Agrippa.jpg
-draft: true
+draft: false
 ---
 
 ![**Agrippa: A Novel of Ancient Rome's Descent into Dictatorship** by Robert Harris](Agrippa.jpg){fig-align="left" width=60%}

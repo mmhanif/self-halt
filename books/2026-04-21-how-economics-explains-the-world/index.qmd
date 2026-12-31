@@ -3,9 +3,11 @@ title: "How Economics Explains the World: A Short History of Humanity"
 description: "**How Economics Explains the World: A Short History of Humanity** by Andrew  Leigh"
 date: 2026-04-21
 categories: [books, "2026", Audible, non-fiction]
-draft: true
+draft: false
+image: How_Economics_Explains_the_World.jpg
 ---
-!**How Economics Explains the World: A Short History of Humanity** by Andrew  Leigh
+![**How Economics Explains the World: A Short History of Humanity** by Andrew Leigh](How_Economics_Explains_the_World.jpg){fig-align="left" width=60%}
+
 <sup>isbn-13: 9780063383784</sup>
 
 *Audible*

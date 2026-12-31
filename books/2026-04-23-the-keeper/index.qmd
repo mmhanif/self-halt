@@ -4,7 +4,7 @@ description: "**The Keeper (Cal Hooper #3)** by Tana French"
 date: 2026-04-23
 categories: [books, "2026", Paperback, fiction]
 image: The_Keeper.jpg
-draft: true
+draft: false
 ---
 ![**The Keeper (Cal Hooper #3)** by Tana French](The_Keeper.jpg){fig-align="left" width=60%}
 

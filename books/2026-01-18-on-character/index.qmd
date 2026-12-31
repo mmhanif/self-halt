@@ -4,7 +4,7 @@ description: "**On Character: Choices That Define a Life** by Stanley McChrystal
 date: 2026-01-18
 categories: [books, "2026", Audible, non-fiction]
 image: On_Character.jpg
-draft: true
+draft: false
 ---
 ![**On Character: Choices That Define a Life** by Stanley McChrystal](On_Character.jpg){fig-align="left" width=60%}
 

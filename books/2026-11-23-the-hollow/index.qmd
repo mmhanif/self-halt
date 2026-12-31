@@ -4,7 +4,7 @@ description: "**The Hollow** by Michael Connelly"
 date: 2026-11-23
 categories: [books, "2026", Audible, fiction]
 image: The_Hollow.jpg
-draft: true
+draft: false
 ---
 
 ![**The Hollow** by Michael Connelly](The_Hollow.jpg){fig-align="left" width=60%}

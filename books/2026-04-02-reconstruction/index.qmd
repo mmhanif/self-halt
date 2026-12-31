@@ -4,7 +4,7 @@ description: "**Reconstruction** by Mick Herron"
 date: 2026-04-02
 categories: [books, "2026", Audible, fiction]
 image: Reconstruction.jpg
-draft: true
+draft: false
 ---
 
 ![**Reconstruction** by Mick Herron](Reconstruction.jpg){fig-align="left" width=60%}

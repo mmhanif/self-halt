@@ -4,7 +4,7 @@ description: "**The Library of Babel** by Jorge Luis Borges"
 date: 2026-03-02
 categories: [books, "2026", Hardcover, fiction]
 image: The_Library_of_Babel.jpg
-draft: true
+draft: false
 ---
 
 ![**The Library of Babel** by Jorge Luis Borges](The_Library_of_Babel.jpg){fig-align="left" width=60%}

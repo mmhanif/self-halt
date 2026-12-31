@@ -4,7 +4,7 @@ description: "**Ironwood** by Michael Connelly"
 date: 2026-05-30
 categories: [books, "2026", Audible, fiction]
 image: Ironwood.jpg
-draft: true
+draft: false
 ---
 
 ![**Ironwood** by Michael Connelly](Ironwood.jpg){fig-align="left" width=60%}

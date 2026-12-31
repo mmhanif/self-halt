@@ -3,9 +3,11 @@ title: "War Is a Racket (Warbler Classics Annotated Edition)"
 description: "**War Is a Racket (Warbler Classics Annotated Edition)** by Smedley D. Butler"
 date: 2026-04-12
 categories: [books, "2026", Hardcover, non-fiction]
-draft: true
+draft: false
+image: War_Is_a_Racket.jpg
 ---
-!**War Is a Racket (Warbler Classics Annotated Edition)** by Smedley D. Butler
+![**War Is a Racket (Warbler Classics Annotated Edition)** by Smedley D. Butler](War_Is_a_Racket.jpg){fig-align="left" width=60%}
+
 <sup>isbn-13: 1965684165</sup>
 
 *Hardcover*
