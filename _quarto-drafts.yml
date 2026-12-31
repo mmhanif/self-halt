@@ -1,0 +1,4 @@
+# Local preview with drafts visible: uv run quarto preview --profile drafts
+# Do not publish with this profile.
+website:
+  draft-mode: visible
