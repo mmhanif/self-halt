@@ -13,6 +13,20 @@ draft: true
 
 *ebook*
 
+# Quotes
+
+> Given the resentments and polarization that afflict us today, Franklin's wisdom should lead us to ask a basic question: What is the purpose of an economy? To increase wealth? Yes, that's good. Growth? Yes, also good. But the purpose of an economy is also something deeper. Its purpose is also to create a good society. A good, stable society where individuals can be free and flourish and live together in harmony. That requires nurturing the sense that we share common rights, common grounds, common truths, and common aspirations. Democracy depends on this.
+>
+> <sup>p. 37</sup>
+
+> In an era without universal military service, what institutions can instill a sense of shared patriotic service across class lines? What policies can help give every kid an equal opportunity? And when it comes to our media and our daily discourse, how can we create news outlets, social media platforms, civil discussions, personal conversations, algorithms, and chatbots that seek to connect us to our common ground rather than inflaming our resentments, engaging us through enraging us, and harvesting clicks through sensationalism?
+>
+> In short, we can try to be more like Franklin. He not only helped craft the sentence that defines our common ground. He lived it. He organized police, fire, and street-sweeping corps; a public library, hospital, and school; a widows' pension fund and a mutual insurance cooperative. He ran a newspaper that was dedicated to publishing a wide variety of opinions and following no party line. He bequeathed a revolving loan fund for young people to start enterprises. He donated to the building funds of each and every church in Philadelphia, and he helped lead the fundraising for a new hall that would provide a pulpit to visiting preachers of any belief, "so that even if the Mufti of Constantinople were to send a missionary to preach Mohammedanism to us, he would find a pulpit at his service." And on his deathbed, he was the largest individual donor to the Congregation Mikveh Israel, the first synagogue in Philadelphia. So when he died, 20,000 mourners watched his funeral procession, which was led by all the clergymen of every faith, including the local rabbi, walking arm-in-arm.
+>
+> That's the ideal of common ground and the American Dream that our founders fought for 250 years ago. That's what we must continue to fight for today so that we can preserve, for ourselves and our posterity, the rights and aspirations that we all share, including to life, liberty and the pursuit of happiness.
+>
+> <sup>p. 41</sup>
+
 # AI Generated Content
 
 ::: {.column-margin}
