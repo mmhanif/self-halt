@@ -1,0 +1,110 @@
+---
+title:  "What I read in 2026"
+categories: [books, lists]
+date: "12/31/2026"
+execute:
+  echo: false
+jupyter: python3
+reading-time: true
+image: 2026Books.png
+draft: true
+---
+
+![](2026Books.png){fig-align="left"}
+
+Jump straight to the [list of all 50 books here](#full-book-list), otherwise keep reading for the highlights.
+
+::: {.column-margin}
+You can find previous years lists [here](../../what-i-read-in.qmd).
+:::
+
+## Non-Fiction Recommendation
+
+## Fiction Recommendation
+
+## The Animal Kingdom
+
+## From Russia With Love
+
+## Spy Stories
+
+## Inside Politics
+
+## The Promised Land
+
+## Communicado
+
+## Out of the box thinking
+
+## Managing Techies
+
+## Miscellania
+
+## Victoriana
+
+## Stalwarts
+A brief mention of books by authors I always read whenever they publish their latest works: 
+
+
+---
+
+## Full book list
+```{python}
+import pandas as pd
+
+df = pd.read_csv("y2026.csv")
+df.rename({'book_type': 'Type'}, axis=1, inplace=True)
+
+def link(row):
+  return f'<a href="../../books/{row.dir_name}">{row.Title}</a>'
+
+df["Book Title"] = df.apply(link, axis=1)
+df = df.sort_values(by=['Book Title']).reset_index()
+df['#'] = df.index+1
+```
+
+```{python}
+#| label: fig-y2026
+#| fig-cap: "All the books I read in 2026"
+from IPython.display import HTML, display
+import itables
+table_df = df[['#', 'Book Title', 'Author', 'Type', 'Genre', 'My Rating']]
+html = itables.to_html_datatable(table_df, 
+      paging=False, 
+      classes="display compact",
+      columnDefs=[{"className": "dt-left", "targets": "_all"}],
+      allow_html=True
+      )
+display(HTML(html))
+```
+```{python}
+import numpy as np
+import matplotlib.pyplot as plt
+
+def make_autopct(values):
+    def my_autopct(pct):
+        total = sum(values)
+        val = int(round(pct*total/100.0))
+        return '{p:.0f}%\n({v:d} books)'.format(p=pct,v=val)
+    return my_autopct
+
+def plot_col(df, col):
+  fig, ax = plt.subplots(figsize=(18, 8), subplot_kw=dict(aspect="equal"))
+  data = df[col].value_counts()
+  wedges, texts, autotexts = ax.pie(data, autopct=make_autopct(data),
+                                    textprops=dict(color="w"))
+  ax.legend(wedges, data.index,
+            title="Genre",
+            loc="center left",
+            bbox_to_anchor=(1, 0, 0.5, 1))
+  plt.setp(autotexts, size=10, weight="bold")
+  ax.set_title(f"Books by {col}")
+  plt.show()
+```
+## Pie Charts
+```{python}
+plot_col(table_df, "Genre")
+```
+```{python}
+plot_col(table_df, "Type")
+```
