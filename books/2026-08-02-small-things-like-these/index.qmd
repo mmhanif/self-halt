@@ -3,11 +3,11 @@ title: "Small Things Like These"
 description: "**Small Things Like These** by Claire Keegan"
 date: 2026-08-02
 categories: [books, "2026", Hardcover, fiction]
-image: Small_Things_Like_These.jpg
+image: Small_Things_Like_These_2.jpg
 draft: false
 ---
 
-![**Small Things Like These** by Claire Keegan](Small_Things_Like_These.jpg){fig-align="left" width=60%}
+![**Small Things Like These** by Claire Keegan](Small_Things_Like_These_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780802158741</sup>
 

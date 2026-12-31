@@ -2,15 +2,15 @@
 title: "A Man In Full"
 description: "**A Man In Full** by Tom Wolfe"
 date: 2026-01-21
-categories: [books, "2026", Paperback, fiction]
-image: A_Man_In_Full.jpg
+categories: [books, "2026", Audible, fiction]
+image: A_Man_In_Full_2.jpg
 draft: false
 ---
-![**A Man In Full** by Tom Wolfe](A_Man_In_Full.jpg){fig-align="left" width=60%}
+![**A Man In Full** by Tom Wolfe](A_Man_In_Full_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781429960694</sup>
 
-*Paperback*
+*Audible*
 
 # My Thoughts
 

@@ -2,7 +2,7 @@
 title: "The Keeper (Cal Hooper #3)"
 description: "**The Keeper (Cal Hooper #3)** by Tana French"
 date: 2026-04-23
-categories: [books, "2026", Paperback, fiction]
+categories: [books, "2026", Audible, fiction]
 image: The_Keeper.jpg
 draft: false
 ---
@@ -10,7 +10,7 @@ draft: false
 
 <sup>isbn-13: 9781405991414</sup>
 
-*Paperback*
+*Audible*
 
 # My Thoughts
 

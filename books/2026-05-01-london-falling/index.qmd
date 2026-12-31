@@ -3,6 +3,7 @@ title: "London Falling: A Mysterious Death in a Gilded City and a Family's Searc
 description: "**London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth** by Patrick Radden Keefe"
 date: 2026-05-01
 categories: [books, "2026", Audible, non-fiction]
+image: london_falling.jpg
 draft: false
 ---
 ![**London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth** by Patrick Radden Keefe](london_falling.jpg){fig-align="left" width=60%}

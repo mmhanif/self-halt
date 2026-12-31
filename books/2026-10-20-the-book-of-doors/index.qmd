@@ -2,7 +2,7 @@
 title: "The Book of Doors"
 description: "**The Book of Doors** by Gareth Brown"
 date: 2026-10-20
-categories: [books, "2026", Kindle, fiction]
+categories: [books, "2026", Audible, fiction]
 image: The_Book_of_Doors.jpg
 draft: false
 ---
@@ -11,7 +11,7 @@ draft: false
 
 <sup>isbn-13: 9780063323988</sup>
 
-*Kindle*
+*Audible*
 
 # My Thoughts
 

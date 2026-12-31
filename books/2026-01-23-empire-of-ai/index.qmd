@@ -3,10 +3,10 @@ title: "Empire of AI"
 description: "**Empire of AI** by Karen Hao"
 date: 2026-01-23
 categories: [books, "2026", Hardcover, non-fiction]
-image: Empire_of_AI.jpg
+image: Empire_of_AI_2.jpg
 draft: false
 ---
-![**Empire of AI** by Karen Hao](Empire_of_AI.jpg){fig-align="left" width=60%}
+![**Empire of AI** by Karen Hao](Empire_of_AI_2.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9780593657515</sup>
 

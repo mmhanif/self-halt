@@ -2,7 +2,7 @@
 title: "The Age of Extraction: How Tech Platforms Conquered the Economy and Threaten Our Future Prosperity"
 description: "**The Age of Extraction: How Tech Platforms Conquered the Economy and Threaten Our Future Prosperity** by Tim Wu"
 date: 2026-09-07
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: The_Age_of_Extraction.jpg
 draft: false
 ---
@@ -11,7 +11,7 @@ draft: false
 
 <sup>isbn-13: 9780593321249</sup>
 
-*Hardcover*
+*Audible*
 
 # My Thoughts
 

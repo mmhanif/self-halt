@@ -3,11 +3,11 @@ title: "Chip War: The Fight for the World's Most Critical Technology"
 description: "**Chip War: The Fight for the World's Most Critical Technology** by Chris Miller"
 date: 2026-07-29
 categories: [books, "2026", Audible, non-fiction]
-image: Chip_War_2.jpg
+image: Chip_War.jpg
 draft: false
 ---
 
-![**Chip War: The Fight for the World's Most Critical Technology** by Chris Miller](Chip_War_2.jpg){fig-align="left" width=60%}
+![**Chip War: The Fight for the World's Most Critical Technology** by Chris Miller](Chip_War.jpg){fig-align="left" width=60%}
 
 <sup>isbn-13: 9781982172008</sup>
 

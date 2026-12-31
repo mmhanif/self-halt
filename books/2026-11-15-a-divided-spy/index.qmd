@@ -2,7 +2,7 @@
 title: "A Divided Spy"
 description: "**A Divided Spy** by Charles Cumming"
 date: 2026-11-15
-categories: [books, "2026", Hardcover, fiction]
+categories: [books, "2026", Audible, fiction]
 image: A_Divided_Spy_2.jpg
 draft: false
 ---
@@ -11,7 +11,7 @@ draft: false
 
 <sup>isbn-13: 9780007467518</sup>
 
-*Hardcover*
+*Audible*
 
 # My Thoughts
 

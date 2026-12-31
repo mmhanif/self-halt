@@ -3,6 +3,7 @@ title: "On the Calculation of Volume I"
 description: "**On the Calculation of Volume I** by Solvej Balle"
 date: 2026-05-03
 categories: [books, "2026", Paperback, fiction]
+image: on_the_calculation_of_volume_1.jpg
 draft: false
 ---
 ![**On the Calculation of Volume I** by Solvej Balle](on_the_calculation_of_volume_1.jpg){fig-align="left" width=60%}

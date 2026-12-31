@@ -2,7 +2,7 @@
 title: "Incorruptible: Why Good Companies Go Bad... and How Great Companies Stay Great"
 description: "**Incorruptible: Why Good Companies Go Bad... and How Great Companies Stay Great** by Eric Ries"
 date: 2026-06-08
-categories: [books, "2026", Hardcover, non-fiction]
+categories: [books, "2026", Audible, non-fiction]
 image: Incorruptible.jpg
 draft: false
 ---
@@ -11,7 +11,7 @@ draft: false
 
 <sup>isbn-13: 9798893311860</sup>
 
-*Hardcover*
+*Audible*
 
 # My Thoughts
 
