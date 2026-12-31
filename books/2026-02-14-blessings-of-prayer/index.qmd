@@ -1,0 +1,90 @@
+---
+title: "Blessings of Prayer"
+description: "**Blessings of Prayer** by Hazrat Mirza Ghulam Ahmad"
+date: 2026-02-14
+categories: [books, "2026", Paperback, non-fiction]
+image: Blessings_of_Prayer.jpg
+draft: true
+---
+
+![**Blessings of Prayer** by Hazrat Mirza Ghulam Ahmad](Blessings_of_Prayer.jpg){fig-align="left" width=60%}
+
+*Paperback*
+
+# AI Generated Content
+
+::: {.column-margin}
+
+Summary by Claude Opus 5.6 (Claude Code). Last revised 2026-12-30.
+
+:::
+
+## Introduction
+
+*Blessings of Prayer* is the English rendering of *Barakatud Du'a*, an Urdu book that Hazrat Mirza Ghulam Ahmad, founder of the Ahmadiyya Muslim Jama'at, published in 1893. Its original title page describes it as a refutation of the ideas of Sir Sayyid Ahmad Khan. [1] Sir Sayyid was a prominent Muslim leader known for modernist and rationalist ideas, and in 1892 he had published two booklets, one on prayer and its acceptance and one on the principles of interpreting the Quran. [2]
+
+The review of those two booklets forms the main body of the book. Around it are shorter pieces: two on a prophecy about Lekhram of Peshawar, an appeal for support addressed to Muslim notables, and an announcement about the author's earlier work, *Barahin-e-Ahmadiyya*. [1]
+
+## Overview of the key points
+
+### Does prayer change anything?
+
+The book first sets out Sir Sayyid's position as the author understands it. Many heartfelt prayers go unanswered, and whatever will happen has already been determined. The Quran's promise that prayers are accepted must therefore mean that they are accepted as worship. Prayer brings the worshipper patience and fortitude, but it does not bring about the thing asked for. [1]
+
+The author replies that destiny works through causes. Sir Sayyid believes that everything is decreed, yet he would not call medicine useless. Prayer, the book argues, is a cause of the same kind, and God has bound the physical and spiritual orders in one chain of cause and effect. When a prayer for rain is accepted, for example, the natural conditions that produce rain are brought about. [1]
+
+### Why some prayers are not granted
+
+Medicines also fail at times, the author notes, and nobody concludes that they have no effect. He reads the verse "Pray unto Me; I will answer your prayer" as referring to obligatory worship, not to every request, and cites another verse to show that God grants what He pleases. [1]
+
+Acceptance also has conditions. Humility and anguish are not enough: prayer calls for righteousness, truthfulness, certainty, love and full attention, and the thing sought must not be harmful to the person. The book compares this to a mother who will not hand her child a burning brand or a snake, however much the child cries for it. [1]
+
+### Seven criteria for interpreting the Quran
+
+Turning to the second booklet, the author says that it contradicts the first. One leaves everything to destiny, while the other treats the properties of things as fixed and beyond God's control. He then offers seven criteria for a sound commentary: [1][2]
+
+1. The testimony of the Quran itself, since its verses support one another
+2. The interpretation of the Prophet Muhammad
+3. The interpretation of his Companions
+4. Reflection on the text with a purified self
+5. The Arabic lexicon
+6. The physical order, as a guide to the spiritual order
+7. The revelation granted to saints, and the visions of the *Muhaddathin*, people honoured with divine revelation who are not prophets
+
+### Revelation and the laws of nature
+
+A long note disputes the view that revelation is a natural human ability. Poets and inventors receive inspiration through their own reflection, the author says, but prophetic revelation comes from outside, as rain falls from the sky. He describes his own experience of it as being held by a powerful external force. [1]
+
+He also argues that God's control over nature is never suspended. Fire and water keep their properties only under His authority. This does not make knowledge useless, he says, because any change follows divine wisdom. [1]
+
+### The prophecy and the appeals
+
+The opening piece defends a prophecy of February 1893 that Lekhram would suffer an extraordinary divine punishment within six years for insulting the Prophet. The author says that an ordinary illness would not count, and that he would be disgraced if the prophecy failed. A later page records a vision on the same subject. [1] Lekhram, or Pandit Lekh Ram, was a leader in the Arya Samaj, a Hindu reform movement. He was stabbed to death in Lahore in March 1897, and the killer was never caught. [3]
+
+The appeal to notables asks for money to publish works in defence of Islam. The author offers to pray for the difficulties of wealthy readers, who would pledge their help if the prayers were fulfilled. [1]
+
+## Overview of the key themes
+
+**Prayer as a relationship.** The book defines prayer as a mutual attraction between a righteous person and God. God's grace draws the person first, and the person's sincerity then draws God closer. The author credits the transformation of Arabia to the Prophet's prayers in the dark of night. [1]
+
+**Destiny and means.** The argument about prayer and the argument about nature rest on one idea: God acts through intermediaries, and remains in control of them. Just as the eye needs the sun, the author reasons, the spiritual order has its own channels, including angels. [1]
+
+**Experience as evidence.** The author repeatedly appeals to what he says he has witnessed, and holds that only people with experience of prayer can speak about it with authority. He invites Sir Sayyid to stay with him for a few months, or to let him publish what is revealed to him in answer to prayers about Sir Sayyid. [1]
+
+**A living religion.** Islam would be a dead faith, the book contends, if revelation, signs and accepted prayers belonged only to the past. It says that heirs to the prophets' blessings appear in every century, and the author presents himself as the one sent for his own. [1]
+
+## Conclusion
+
+*Blessings of Prayer* joins a dispute about prayer to a wider one about how God acts in the world. Against the view that prayer only consoles, it holds that prayer is among the causes through which God's decree takes effect. Its criteria for reading the Quran, its account of revelation and its prophecy all serve the same claim: that God still hears, answers and speaks. [1]
+
+## Further Reading
+
+* *Barahin-e-Ahmadiyya* by Hazrat Mirza Ghulam Ahmad
+* *A'ina-e-Kamalat-e-Islam* by Hazrat Mirza Ghulam Ahmad
+* *Taudih-e-Maram* by Hazrat Mirza Ghulam Ahmad
+* *An Introduction to the Hidden Treasures of Islam* by Syed Hasanat Ahmad
+
+### Sources
+* [1] Islam International Publications, Blessings of Prayer (full text): <https://files.alislam.cloud/pdf/Blessings-of-Prayer.pdf>
+* [2] Wikipedia, Blessings of Prayer: <https://en.wikipedia.org/wiki/Blessings_of_Prayer>
+* [3] Wikipedia, Pandit Lekh Ram: <https://en.wikipedia.org/wiki/Pandit_Lekh_Ram>
