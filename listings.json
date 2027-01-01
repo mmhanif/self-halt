@@ -1,9 +1,61 @@
 [
   {
+    "listing": "/ddia.html",
+    "items": [
+      "/projects/ddia/ddia-chapter-4/index.html",
+      "/projects/ddia/ddia-chapter-4-presentation/index.html"
+    ]
+  },
+  {
     "listing": "/books.html",
     "items": [
+      "/books/2026-12-31-the-agi-chronicles/index.html",
+      "/books/2026-12-21-if-anyone-builds-it-everyone-dies/index.html",
       "/books/2026-12-17-the-infinity-machine/index.html",
+      "/books/2026-11-23-the-hollow/index.html",
+      "/books/2026-11-15-a-divided-spy/index.html",
+      "/books/2026-10-22-vertical-run/index.html",
+      "/books/2026-10-20-the-book-of-doors/index.html",
+      "/books/2026-10-03-agrippa/index.html",
       "/books/2026-09-30-the-prize/index.html",
+      "/books/2026-09-07-the-age-of-extraction/index.html",
+      "/books/2026-09-02-the-day-tripper/index.html",
+      "/books/2026-08-27-the-collaborators/index.html",
+      "/books/2026-08-22-the-future-of-work-is-grey/index.html",
+      "/books/2026-08-22-in-lieu-of-you/index.html",
+      "/books/2026-08-19-the-greatest-sentence-ever-written/index.html",
+      "/books/2026-08-12-apple-in-china/index.html",
+      "/books/2026-08-11-three-reasons-for-revenge/index.html",
+      "/books/2026-08-02-small-things-like-these/index.html",
+      "/books/2026-07-29-chip-war/index.html",
+      "/books/2026-07-14-chokepoints/index.html",
+      "/books/2026-06-23-crypt-currency/index.html",
+      "/books/2026-06-17-underground-empire/index.html",
+      "/books/2026-06-08-incorruptible/index.html",
+      "/books/2026-06-02-ai-for-good/index.html",
+      "/books/2026-05-31-the-oracle/index.html",
+      "/books/2026-05-30-ironwood/index.html",
+      "/books/2026-05-23-the-hidden-globe/index.html",
+      "/books/2026-05-23-gods-junk-drawer/index.html",
+      "/books/2026-05-03-on-the-calculation-of-volume-i/index.html",
+      "/books/2026-05-01-london-falling/index.html",
+      "/books/2026-04-27-a-historian-in-gaza/index.html",
+      "/books/2026-04-23-the-keeper/index.html",
+      "/books/2026-04-21-how-economics-explains-the-world/index.html",
+      "/books/2026-04-15-between-two-rivers/index.html",
+      "/books/2026-04-15-why-we-get-sick/index.html",
+      "/books/2026-04-12-war-is-a-racket/index.html",
+      "/books/2026-04-02-reconstruction/index.html",
+      "/books/2026-03-17-beyond-broadhall/index.html",
+      "/books/2026-03-14-the-86-fix/index.html",
+      "/books/2026-03-11-the-philosopher-in-the-valley/index.html",
+      "/books/2026-03-02-the-library-of-babel/index.html",
+      "/books/2026-02-22-i-see-youve-called-in-dead/index.html",
+      "/books/2026-02-14-blessings-of-prayer/index.html",
+      "/books/2026-01-23-empire-of-ai/index.html",
+      "/books/2026-01-22-intellectuals/index.html",
+      "/books/2026-01-21-a-man-in-full/index.html",
+      "/books/2026-01-18-on-character/index.html",
       "/books/2025-12-24-the-millionaire-fastlane/index.html",
       "/books/2025-12-12-the-story-of-russia/index.html",
       "/books/2025-12-12-there-is-no-antimemetics-division/index.html",
@@ -424,15 +476,9 @@
     ]
   },
   {
-    "listing": "/ddia.html",
-    "items": [
-      "/projects/ddia/ddia-chapter-4/index.html",
-      "/projects/ddia/ddia-chapter-4-presentation/index.html"
-    ]
-  },
-  {
     "listing": "/what-i-read-in.html",
     "items": [
+      "/posts/2026-12-31-what-i-read-in-2026/index.html",
       "/posts/2025-12-31-what-i-read-in-2025/index.html",
       "/posts/2024-12-31-what-i-read-in-2024/index.html",
       "/posts/2023-12-31-what-i-read-in-2023/index.html",
@@ -449,6 +495,7 @@
   {
     "listing": "/posts.html",
     "items": [
+      "/posts/2026-12-31-what-i-read-in-2026/index.html",
       "/posts/2026-10-27-building-team-togetherness-using-trivia/index.html",
       "/posts/2025-12-31-what-i-read-in-2025/index.html",
       "/posts/2025-12-25-using-ai-to-generate-book-summaries/index.html",
