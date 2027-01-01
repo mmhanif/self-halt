@@ -7,44 +7,104 @@ execute:
 jupyter: python3
 reading-time: true
 image: 2026Books.png
-draft: true
+draft: false
 ---
 
 ![](2026Books.png){fig-align="left"}
 
-Jump straight to the [list of all 50 books here](#full-book-list), otherwise keep reading for the highlights.
+Jump straight to the [list of all 47 books here](#full-book-list), otherwise keep reading for the highlights.
 
 ::: {.column-margin}
-You can find previous years lists [here](../../what-i-read-in.qmd).
+You can find previous years' lists [here](../../what-i-read-in.qmd).
 :::
 
-## Non-Fiction Recommendation
+## Feel the AGI
+From about 2018 to 2021 I worked on a few NLP-related projects. Back then it was all about Word2Vec and Sesame Street-themed models like BERT and ELMo. They were pretty cool but niche with no sense that their descendants might one day rule the world. My next few roles moved me away from NLP and Deep Learning.
+Then in just the last two or three years the models have gotten what seems like exponentially better - to the extent that talking about AGI doesn't seem totally crazy anymore.
 
-## Fiction Recommendation
+::: {.column-margin}
+[Former OpenAI Chief Scientist Ilya Sutskever reportedly led meetings with the chant "Feel the AGI! Feel the AGI!"](https://sfisms.org/feel-the-agi)
+:::
 
-## The Animal Kingdom
+So this year I wanted to explore how we had gotten to where we are today and what had happened at the frontier labs in the intervening years. The last book I read this year on this topic, [The AGI Chronicles](../../books/2026-12-31-the-agi-chronicles/), was the most up-to-date
+and also provided the widest view of what had happened at DeepMind, Google, OpenAI and Anthropic. If you want to read one book on this topic, this is the one I would recommend.
 
-## From Russia With Love
+The book that I enjoyed the most was [The Infinity Machine](../../books/2026-12-17-the-infinity-machine/), about Demis Hassabis and DeepMind. Hassabis is (to me at least) the most relatable of all the characters in the AGI space, despite being clearly a genius and intensely competitive.
+The strength of the book is that it tries to explain the nuances of the models and how they evolve over time, so from a learning aspect this one was the most satisfying.
 
-## Spy Stories
+[Empire of AI](../../books/2026-01-23-empire-of-ai/), while focused primarily on OpenAI, is more generally about the dark side of the AI revolution - in the words of the author Karen Hao:
 
-## Inside Politics
+> [The AI companies] seize and extract precious resources to feed their vision of artificial intelligence: the work of artists and writers; the data of countless individuals posting about their experiences and observations online; the land, energy, and water required to house and run massive data centers and supercomputers. So too do the new empires exploit the labor of people globally to clean, tabulate, and prepare that data for spinning into lucrative AI technologies. They project tantalizing ideas of modernity and posture aggressively about the need to defeat other empires to provide cover for, and to fuel, invasions of privacy, theft, and the cataclysmic automation of large swaths of meaningful economic opportunities.
 
-## The Promised Land
+I started reading [If Anyone Builds It, Everyone Dies](../../books/2026-12-21-if-anyone-builds-it-everyone-dies/) with a great deal of skepticism about the premise spelled out in the title of the book. After reading it, I do think the authors make a lot of excellent points. My personal AI-related [P(doom)](https://en.wikipedia.org/wiki/P(doom)) has gone from about 1% to 10% after finishing the book. What the authors are saying in a nutshell is that
+modern AIs are "grown" not "crafted" and nobody really knows what is going on inside the models. This is validated by the other books mentioned here. There is still somewhat of a leap to a super-intelligent AI deciding that humans must go, but the mechanisms laid out by the authors by which an AI could go about accomplishing this
+are scarily plausible. This is a book worth reading, even if you disagree with its premise - perhaps especially if you disagree.
 
-## Communicado
+::: {.column-margin}
+Eliezer Yudkowsky, one of the authors of [If Anyone Builds It, Everyone Dies](../../books/2026-12-21-if-anyone-builds-it-everyone-dies/), also wrote one of the longest books I've ever read - the self-published fan fic [Harry Potter and the Methods of Rationality](../../books/2021-01-23-harry-potter-and-the-methods-of-rationality/). Think of a Harry Potter with the mind and personality of Demis Hassabis, dedicated to the scientific method!
+:::
 
-## Out of the box thinking
+## Business, Economics and Geopolitical Competition
 
-## Managing Techies
+[The Prize](../../books/2026-09-30-the-prize/) tells the story of the oil business from its start in the 1850s up until the first Gulf War in the 1990s. This is a massive book -
+over 900 pages in the paperback version and 46 hours of listening on Audible. Strangely, I found there wasn't a boring minute and the narrative ripped along at a good pace.
+The story of the oil business is strongly intertwined with world history over the last 170-odd years. This book gives you a lot of insight into how much the need for oil and access to oil shaped major historical events and decisions.
 
-## Miscellania
+[Apple in China](../../books/2026-08-12-apple-in-china/) was another great book, providing insights into Apple, China and the tech industry in general. A fascinating read - I didn't realize how interdependent Apple and China had become over the last few decades.
 
-## Victoriana
+[Chip War](../../books/2026-07-29-chip-war/) takes a look at the overall chip industry from the days of the first transistor to recent years. The story of how a major segment of the world economy is dependent on a single company based in Taiwan is eye-opening.
+
+[Chokepoints](../../books/2026-07-14-chokepoints/) and [Underground Empire](../../books/2026-06-17-underground-empire/) both look at how business and economics have been weaponized, primarily by the US, in the last few decades (i.e. well before Trump's recent love affair with tariffs).
+
+[The Hidden Globe](../../books/2026-05-23-the-hidden-globe/) opens the covers on different places, for example "freeports", around the world that are taking advantage of loopholes to circumvent regulation and laws.
+
+[Incorruptible](../../books/2026-06-08-incorruptible/) is a great book by Lean Startup author Eric Ries. He talks about how erstwhile mission-driven companies inevitably seem to fall back to whatever actions will generate the most profit in the short term.
+He claims that the reasons for this are largely structural and then proposes mechanisms by which company founders can protect their original purpose and mission.
+
+[The Age of Extraction](../../books/2026-09-07-the-age-of-extraction/) shows what happens when companies move away from their original mission, focusing on the (mostly negative) impact of the big tech platforms on society.
+
+## Time After Time
+
+I'm a sucker for time travel stories in all different forms and variations. [On the Calculation of Volume I](../../books/2026-05-03-on-the-calculation-of-volume-i/) by Solvej Balle had a plot that on a superficial level we've seen before: someone stuck in the same day that repeats continuously.
+However, her take on it is quite unexpected and the language, translated from the original Danish, is beautiful.
+
+> I am not saying I have lost hope. It just doesn’t come by so often any more. It has moved away. It was quite undramatic, it did not slam the door behind it, it is more as if, like an animal, it has found new hunting grounds, like a cat that has moved next door or a plant that has scattered its seeds where they are more likely to grow.
+
+[The Day Tripper](../../books/2026-09-02-the-day-tripper/) was a brilliant and unexpectedly emotional story of someone who starts living their life "out of order", one day at a time.
+
+[The Book of Doors](../../books/2026-10-20-the-book-of-doors/) is more of a fantasy novel, but has some novel time travel elements woven into it.
+
+If time travel and nostalgia for 80s and 90s Britain appeal to you, then Keith Pearson's books [The '86 Fix](../../books/2026-03-14-the-86-fix/), [Beyond Broadhall](../../books/2026-03-17-beyond-broadhall/) and [In Lieu of You](../../books/2026-08-22-in-lieu-of-you/) will be right up your alley.
+
+## Miscellanea
+
+[London Falling](../../books/2026-05-01-london-falling/) was a disturbing look at Britain's underworld through the true story of a young man who spins a fictional persona for himself and gets himself tangled up with that underworld. Highly recommended.
+
+[A Man in Full](../../books/2026-01-21-a-man-in-full/) was a great novel by Tom Wolfe from the late 90s with an unexpected injection of Stoic philosophy into the plot line.
+
+## Short but Weighty
+
+[The Greatest Sentence Ever Written](../../books/2026-08-19-the-greatest-sentence-ever-written/) by Walter Isaacson is a short but powerful analysis of the second sentence of the Declaration of Independence. Well worth the read.
+
+[Small Things Like These](../../books/2026-08-02-small-things-like-these/) is the first Claire Keegan novel I've read. On the evidence of this book, I am looking forward to reading more from her back catalog.
+
+[The Library of Babel](../../books/2026-03-02-the-library-of-babel/) was an anthology of short stories from Jorge Luis Borges. This was my first time reading any of his work, and I was taken aback by how much of his writing felt like it spoke to what is going on today. A writer ahead of his time.
 
 ## Stalwarts
-A brief mention of books by authors I always read whenever they publish their latest works: 
 
+A brief mention of books by authors I always read whenever they publish their latest works:
+
+Michael Connelly reliably churns out two novels a year. [The Hollow](../../books/2026-11-23-the-hollow/) and [Ironwood](../../books/2026-05-30-ironwood/) were both up to his usual standards.
+
+Tana French is less prolific and any new work from her is a cause for celebration. [The Keeper](../../books/2026-04-23-the-keeper/) was the third book in her Cal Hooper trilogy, set in the West of Ireland. A satisfying completion of the series.
+
+[Agrippa](../../books/2026-10-03-agrippa/) was the latest historical novel from Robert Harris and a welcome return to Ancient Rome.
+
+J. Zachary Pike's first three books set in the world of Arth, but with quirky parallels to happenings in our own world, have been a lot of fun. [Crypt Currency](../../books/2026-06-23-crypt-currency/) continues in the same vein.
+
+[Reconstruction](../../books/2026-04-02-reconstruction/) was a read from [Slow Horses](../../books/2024-04-03-slow-horses/) author Mick Herron's back catalog.
+
+[God's Junk Drawer](../../books/2026-05-23-gods-junk-drawer/) was the latest from Peter Clines. Still waiting for him to reattain the peak of his *14*-era books.
 
 ---
 
@@ -53,7 +113,7 @@ A brief mention of books by authors I always read whenever they publish their la
 import pandas as pd
 
 df = pd.read_csv("y2026.csv")
-df.rename({'book_type': 'Type'}, axis=1, inplace=True)
+df.rename({'book_type': 'Format'}, axis=1, inplace=True)
 
 def link(row):
   return f'<a href="../../books/{row.dir_name}">{row.Title}</a>'
@@ -68,9 +128,9 @@ df['#'] = df.index+1
 #| fig-cap: "All the books I read in 2026"
 from IPython.display import HTML, display
 import itables
-table_df = df[['#', 'Book Title', 'Author', 'Type', 'Genre', 'My Rating']]
-html = itables.to_html_datatable(table_df, 
-      paging=False, 
+table_df = df[['#', 'Book Title', 'Author', 'Format', 'Genre', 'My Rating']]
+html = itables.to_html_datatable(table_df,
+      paging=False,
       classes="display compact",
       columnDefs=[{"className": "dt-left", "targets": "_all"}],
       allow_html=True
@@ -94,7 +154,7 @@ def plot_col(df, col):
   wedges, texts, autotexts = ax.pie(data, autopct=make_autopct(data),
                                     textprops=dict(color="w"))
   ax.legend(wedges, data.index,
-            title="Genre",
+            title=col,
             loc="center left",
             bbox_to_anchor=(1, 0, 0.5, 1))
   plt.setp(autotexts, size=10, weight="bold")
@@ -106,5 +166,5 @@ def plot_col(df, col):
 plot_col(table_df, "Genre")
 ```
 ```{python}
-plot_col(table_df, "Type")
+plot_col(table_df, "Format")
 ```
